@@ -37,8 +37,9 @@ personal-site/
 
 ## 发布说明
 
-GitHub Pages 发布时保持仓库根目录即本文件夹内容，`index.html` 必须位于发布目录
-根层。本站发布账号：[github.com/yqfin](https://github.com/yqfin)。
+- 公开网址：<https://yqfin.github.io/personal-site/>（GitHub Pages，main 分支根目录）
+- 源码仓库：<https://github.com/yqfin/personal-site>
+- `index.html` 位于发布目录根层；首次发布 2026 年 12 月 26 日，同日线上复测通过。
 
 ## 素材与隐私说明
 
